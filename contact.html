@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Educa — Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header small">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">Educa.</a>
+
+    <nav id="navMenu" class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="menuBtn" class="menu-btn"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+
+<!-- CONTACT PAGE STYLE LIKE SCREENSHOT -->
+<section class="contact-section">
+  <div class="contact-card-full">
+
+    <!-- LEFT TEXT SECTION -->
+    <div class="contact-left">
+      <h1>Let’s chat.</h1>
+      <p>Feel free to ask anything. We're here to help you.</p>
+    </div>
+
+    <!-- RIGHT FORM SECTION -->
+    <form id="contactForm" class="contact-form-box">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Message" rows="4" required></textarea>
+      <button class="btn black-btn">Send message</button>
+      <p id="formMessage" class="success-msg"></p>
+    </form>
+
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>Educa - Contact</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

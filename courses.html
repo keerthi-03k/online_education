@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Educa — Courses</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+<header class="header small">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">Educa.</a>
+
+    <nav id="navMenu" class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="courses.html">Courses</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button id="menuBtn" class="menu-btn"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <h2>All Courses</h2>
+
+    <input id="filterInput" class="filter-input" placeholder="Search Courses" style="margin-bottom: 20px ;">
+    <div id="coursesGridAll" class="grid"></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>Educa - Courses</div>
+    <div class="muted"> <span id="year2"></span></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
